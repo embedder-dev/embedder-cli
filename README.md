@@ -41,7 +41,7 @@ target.
 Embedder indexes the datasheets, reference manuals, errata, and SVD files for
 your hardware and cites the sections behind hardware-specific decisions. Its
 hardware catalog covers 600+ MCU platforms from 14 chip and board manufacturers
-and 5,800+ peripherals such as sensors, drivers, memories, and radios. For a
+and 6,000+ peripherals such as sensors, drivers, memories, and radios. For a
 part outside the catalog, you add its datasheet.
 
 Every file edit is checked against the part's SVD. The check flags unknown
@@ -162,7 +162,7 @@ self-hosted instance, run `embedder connect <url>`.
 
 The catalog lists 600+ platforms from 14 chip and board manufacturers,
 including ST, NXP, Nordic, Espressif, Infineon, Renesas, Silicon Labs, TI,
-Microchip, XMOS, Raspberry Pi, and Arduino, and 5,800+ peripherals. Search for
+Microchip, XMOS, Raspberry Pi, and Arduino, and 6,000+ peripherals. Search for
 your part on the [supported hardware](https://docs.embedder.com/supported-hardware/overview)
 pages.
 
